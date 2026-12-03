@@ -55,7 +55,6 @@ static void worker(void) {
   uart_puts("\n");
 
   /* exit */
-  uart_puts("Workers has worked his work.\n");
   process_exit(0);
 }
 
